@@ -2,17 +2,35 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport"
-        content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>Casa Rural</title>
+  <link rel="stylesheet" href="/css/estilos.css">
 </head>
 <body>
 
+<header>
   <h1>Bienvenidos a nuestra casa rural</h1>
+  <nav>
+    <a href="/">Inicio</a>
+    <a href="/habitaciones.html">Habitaciones</a>
+    <a href="/reservas.html">Solicitar reserva</a>
+    <a href="/admin.html">Administración</a>
+  </nav>
+</header>
 
+<main>
   <p>Un lugar para descansar y disfrutar
      de la naturaleza.</p>
+
+  <p><a href="/reservas.html">Solicita tu reserva</a> ·
+     <a href="/habitaciones.html">Ver habitaciones</a></p>
+
+  <h2>Habitaciones</h2>
+  <div id="lista-habitaciones">Cargando…</div>
+</main>
+
+<script src="/js/app.js" type="module"></script>
 
 </body>
 </html>

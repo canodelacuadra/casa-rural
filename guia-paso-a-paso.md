@@ -292,6 +292,11 @@ Añadir una página sencilla de presentación:
 </html>
 ```
 
+> **Ampliación (Fase 6):** el `index.html` final añade `<nav>` con enlaces
+> (Inicio / Habitaciones / Solicitar reserva / Administración), enlaza
+> `/css/estilos.css` y muestra el catálogo con `<div id="lista-habitaciones">`
+> + `<script src="/js/app.js" type="module">`. Ver `public/index.html`.
+
 ## 11. Crear nuestro primer Worker
 
 Crear `src/index.js`:
