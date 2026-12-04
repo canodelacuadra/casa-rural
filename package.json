@@ -1,7 +1,7 @@
 {
   "name": "casa-rural",
   "version": "1.0.0",
-  "description": "**Proyecto didáctico Full Stack | IFCD0210**",
+  "description": "Casa rural - app de reservas con Cloudflare (Workers + D1). Proyecto didactico IFCD0210.",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
