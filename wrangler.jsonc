@@ -10,5 +10,14 @@
     "run_worker_first": [
       "/api/*"
     ]
-  }
+  },
+
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "casa-rural-db",
+      "database_id": "715cc44b-baf6-4654-93a9-74423e47f259",
+      "migrations_dir": "migrations"
+    }
+  ]
 }
