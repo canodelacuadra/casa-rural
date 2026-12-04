@@ -85,6 +85,11 @@ npx wrangler d1 create casa-rural-db --location=weur   # copiar database_id a wr
 npx wrangler secret put ADMIN_USER
 npx wrangler secret put ADMIN_PASSWORD_HASH
 npx wrangler secret put TURNSTILE_SECRET_KEY   # opcional
+
+# Credenciales admin
+npx wrangler secret put ADMIN_USER             # p.ej. admin
+node scripts/hash-password.mjs "tu-contraseña" # imprime hash PBKDF2...
+npx wrangler secret put ADMIN_PASSWORD_HASH    # ...que se guarda como secreto (no texto plano)
 ```
 
 ## Endpoints de la API

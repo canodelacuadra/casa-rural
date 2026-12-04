@@ -664,6 +664,25 @@ Utilizaremos contraseñas almacenadas mediante hash seguro y sesiones protegidas
 
 No almacenaremos contraseñas en texto plano ni confiaremos en controles de acceso implementados únicamente en JavaScript.
 
+### Claves de administración (demo didáctica)
+
+Para una **demo con datos ficticios** usaremos un administrador de prueba **claramente marcado**, pero **sin romper la seguridad**:
+
+```bash
+npx wrangler secret put ADMIN_USER             # p.ej. admin
+node scripts/hash-password.mjs "contraseña"    # genera hash PBKDF2...
+npx wrangler secret put ADMIN_PASSWORD_HASH    # ...que se guarda como secreto
+npx wrangler secret put TURNSTILE_SECRET_KEY   # opcional (Cloudflare Turnstile)
+```
+
+- No `admin`/`admin` ni `1234`. No guardar la contraseña en texto plano, **no subirla a Git**, no ponerla en `public/`, `wrangler.jsonc`, `.dev.vars` commiteado ni en el frontend.
+- Solo se almacena el **hash** (`pbkdf2$...`) en el secreto `ADMIN_PASSWORD_HASH`; la contraseña la elige el alumno. `ADMIN_USER` no es secreto. `database_id` de D1 **no es** una clave.
+- `npx wrangler secret list` muestra **nombres**, no valores; **no se puede recuperar** un secreto, solo re-`wrangler secret put`.
+- No hay "clave" en el JavaScript del frontend: tras `POST /api/admin/login` se crea sesión `sesion` **HttpOnly; Secure; SameSite=Strict** en D1 `sesiones`.
+- **Para producción/alumnos:** cada cuenta sus propios secretos, contraseña distinta, rotación, **Turnstile + rate limiting + WAF**, sin datos personales reales.
+- Panel: `/admin.html`. Local: `.dev.vars` (gitignored).
+- Nota PowerShell: `curl -d '{...}'` mutila comillas; usar `Invoke-RestMethod` o `--data-binary @archivo.json`.
+
 ## 27. Evitar reservas duplicadas
 
 La aplicación deberá comprobar los intervalos de fechas.
