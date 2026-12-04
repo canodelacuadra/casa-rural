@@ -34,9 +34,9 @@ casa-rural/
 │   ├── admin.html         # zona privada
 │   ├── css/estilos.css
 │   ├── img/               # imágenes (SVG original sin regalías; o fotos royalty-free)
-│   │   ├── hero-casa.svg
-│   │   ├── hab-1.svg
-│   │   └── hab-2.svg
+│   │   ├── casa-rural.webp
+│   │   ├── habitacion-casa-rural.webp
+│   │   └── interio-casa-rural.webp
 │   └── js/app.js, reservas.js, admin.js
 ├── src/index.js           # Worker + API REST
 ├── migrations/            # migraciones D1
@@ -195,3 +195,4 @@ Base: https://developers.cloudflare.com/
 ---
 
 Guía original paso a paso: **[guia-paso-a-paso.md](guia-paso-a-paso.md)**
+
