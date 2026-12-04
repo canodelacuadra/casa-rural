@@ -624,6 +624,12 @@ const habitaciones = await respuesta.json();
 
 Representaremos los resultados en el HTML.
 
+### Imágenes sin regalías y mejora de interfaz
+
+- **Imágenes royalty-free**: fuentes libres **Unsplash**, **Pexels**, **Pixabay** (licencia gratuita; revisar si exige atribución; Unsplash no la requiere pero se agradece; evitar personas identificables/logos). Descargar a `public/img/`, formato **WebP**, `alt`, `width/height`, `loading="lazy"`, responsive; servir desde Static Assets (no hotlink). **Alternativa sin copyright:** imágenes **originales** (dibujadas o generadas) — no hay que comprobar licencia.
+- Este proyecto incluye **SVG originales sin regalías**: `img/hero-casa.svg`, `img/hab-1.svg`, `img/hab-2.svg`. Hero en inicio + foto por habitación (`/img/hab-<id>.svg`, `onerror` la oculta si no existe). **Para usar fotos reales:** sustituir esos archivos (o `hab-<id>.png/.webp`) en `public/img/`, manteniendo `alt`.
+- **UI** (`css/estilos.css`): paleta, tipografía, header/nav, **grid de cards** responsive, `:focus-visible`, estados, mobile-first, `prefers-reduced-motion`, contraste; `alt`, `label`, no color solo como info.
+
 ## 24. Crear el formulario de reservas
 
 El formulario recogerá:

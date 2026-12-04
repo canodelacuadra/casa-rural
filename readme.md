@@ -33,6 +33,10 @@ casa-rural/
 │   ├── reservas.html
 │   ├── admin.html         # zona privada
 │   ├── css/estilos.css
+│   ├── img/               # imágenes (SVG original sin regalías; o fotos royalty-free)
+│   │   ├── hero-casa.svg
+│   │   ├── hab-1.svg
+│   │   └── hab-2.svg
 │   └── js/app.js, reservas.js, admin.js
 ├── src/index.js           # Worker + API REST
 ├── migrations/            # migraciones D1

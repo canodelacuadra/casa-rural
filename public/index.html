@@ -9,7 +9,7 @@
 </head>
 <body>
 
-<header>
+<header class="site"><div class="site-inner">
   <h1>Bienvenidos a nuestra casa rural</h1>
   <nav>
     <a href="/">Inicio</a>
@@ -17,9 +17,15 @@
     <a href="/reservas.html">Solicitar reserva</a>
     <a href="/admin.html">Administración</a>
   </nav>
-</header>
+</div></header>
 
 <main>
+  <figure class="hero">
+    <img src="/img/hero-casa.svg" alt="Casa rural entre árboles" width="800" height="350">
+    <figcaption class="hero-caption"><h2>Descansa en la naturaleza</h2>
+      <p>Un lugar para descansar y disfrutar de la naturaleza.</p></figcaption>
+  </figure>
+
   <p>Un lugar para descansar y disfrutar
      de la naturaleza.</p>
 
@@ -27,7 +33,7 @@
      <a href="/habitaciones.html">Ver habitaciones</a></p>
 
   <h2>Habitaciones</h2>
-  <div id="lista-habitaciones">Cargando…</div>
+  <div id="lista-habitaciones" class="grid">Cargando…</div>
 </main>
 
 <script src="/js/app.js" type="module"></script>

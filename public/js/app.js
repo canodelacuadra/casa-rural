@@ -11,6 +11,8 @@ try {
   } else {
     contenedor.innerHTML = habitaciones.map(h => `
       <article class="card">
+        <img src="/img/hab-${h.id}.svg" alt="${escapar(h.nombre)}" loading="lazy" width="600" height="450"
+             onerror="this.style.display='none'">
         <h3>${escapar(h.nombre)}</h3>
         <p>${escapar(h.descripcion ?? "")}</p>
         <p class="precio">${h.precio_noche} €/noche</p>

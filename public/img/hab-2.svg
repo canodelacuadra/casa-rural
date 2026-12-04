@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Casa entera">
+  <rect width="600" height="450" fill="#efe7da"/>
+  <polygon points="120,160 300,70 480,160" fill="#9c4a3c"/>
+  <rect x="150" y="160" width="300" height="200" fill="#f3ece0" stroke="#d8cdb8"/>
+  <rect x="270" y="250" width="60" height="110" fill="#6b4a3a"/>
+  <rect x="185" y="195" width="55" height="55" fill="#bcd3dd" stroke="#6b4a3a"/>
+  <rect x="360" y="195" width="55" height="55" fill="#bcd3dd" stroke="#6b4a3a"/>
+  <rect x="300" y="300" width="120" height="60" rx="8" fill="#9bb78a"/>
+</svg>
