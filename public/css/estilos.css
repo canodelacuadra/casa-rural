@@ -1,0 +1,16 @@
+:root { color-scheme: light; }
+body { font-family: system-ui, sans-serif; margin: 0; color: #222; background: #faf7f2; }
+header, main, footer { max-width: 60rem; margin: 0 auto; padding: 1rem; }
+nav a { margin-right: 1rem; color: #2e5339; }
+h1 { color: #2e5339; }
+.card { background: #fff; border: 1px solid #e3ddd2; border-radius: .5rem; padding: 1rem; margin: .75rem 0; }
+.precio { font-weight: bold; color: #2e5339; }
+label { display: block; margin: .5rem 0 .2rem; }
+input, select, button { font: inherit; padding: .45rem; }
+input, select { width: 100%; max-width: 24rem; box-sizing: border-box; }
+button { background: #2e5339; color: #fff; border: 0; border-radius: .3rem; padding: .55rem 1rem; cursor: pointer; margin-top: .75rem; }
+button.secundario { background: #777; margin-left: .5rem; }
+.mensaje { margin-top: 1rem; padding: .75rem; border-radius: .3rem; }
+.ok { background: #e3f3e6; border: 1px solid #7bbf8a; }
+.error { background: #fde8e8; border: 1px solid #e39; }
+.aviso { color: #555; font-size: .9rem; }

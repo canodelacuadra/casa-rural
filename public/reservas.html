@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solicitar reserva — Casa Rural</title>
+  <link rel="stylesheet" href="/css/estilos.css">
+</head>
+<body>
+<header>
+  <h1>Casa Rural</h1>
+  <nav>
+    <a href="/">Inicio</a>
+    <a href="/habitaciones.html">Habitaciones</a>
+    <a href="/reservas.html">Solicitar reserva</a>
+  </nav>
+</header>
+<main>
+  <h2>Solicitar reserva</h2>
+  <p class="aviso">Recibir la solicitud no implica que la reserva quede confirmada.</p>
+
+  <form id="form-reserva" class="card" novalidate>
+    <label for="habitacion">Habitación</label>
+    <select id="habitacion" name="habitacion_id" required></select>
+
+    <label for="nombre">Nombre</label>
+    <input id="nombre" name="nombre_cliente" type="text" required minlength="2">
+
+    <label for="email">Correo electrónico</label>
+    <input id="email" name="email" type="email" required>
+
+    <label for="entrada">Fecha de entrada</label>
+    <input id="entrada" name="fecha_entrada" type="date" required>
+
+    <label for="salida">Fecha de salida</label>
+    <input id="salida" name="fecha_salida" type="date" required>
+
+    <button type="button" id="btn-disponibilidad" class="secundario">Comprobar disponibilidad</button>
+    <button type="submit">Enviar solicitud</button>
+
+    <div id="mensaje" class="mensaje" hidden></div>
+  </form>
+</main>
+<script src="/js/reservas.js" type="module"></script>
+</body>
+</html>
