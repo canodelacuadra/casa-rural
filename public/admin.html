@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Administración — Casa Rural</title>
+  <link rel="stylesheet" href="/css/estilos.css">
+</head>
+<body>
+<header>
+  <h1>Casa Rural — Administración</h1>
+  <nav><a href="/">Inicio</a><a href="/reservas.html">Solicitar reserva</a></nav>
+</header>
+<main>
+  <section id="login" class="card">
+    <h2>Acceso</h2>
+    <label for="user">Usuario</label><input id="user" autocomplete="username">
+    <label for="pass">Contraseña</label><input id="pass" type="password" autocomplete="current-password">
+    <button id="btn-login">Entrar</button>
+    <div id="msg-login" class="mensaje" hidden></div>
+  </section>
+
+  <section id="panel" hidden>
+    <button id="btn-logout" class="secundario">Cerrar sesión</button>
+    <h2>Solicitudes de reserva</h2>
+    <div id="lista">Cargando…</div>
+  </section>
+</main>
+<script src="/js/admin.js" type="module"></script>
+</body>
+</html>
